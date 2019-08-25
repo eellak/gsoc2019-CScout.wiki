@@ -5,3 +5,5 @@ This project is a part of the Google Summer of Code under the supervision of Ope
 ## Table of Contents
 * [Home](https://github.com/eellak/gsoc2019-CScout/wiki)
 * [Installation](https://github.com/eellak/gsoc2019-CScout/wiki/Installation)
+* [Operation](https://github.com/eellak/gsoc2019-CScout/wiki/Operatiion)
+* [Progress](https://github.com/eellak/gsoc2019-CScout/wiki/Progress)
