@@ -3,7 +3,7 @@ To build and run [Microsoft’s C++ REST SDK](https://github.com/microsoft/cppre
 
 To view CScout's diagrams you must have the [GraphViz](http://www.graphviz.org/) dot command in your executable file path.
 
-Front End build and deployment requires [Node Package Manager](https://www.npmjs.com/) and [NodeJS](https://nodejs.org).
+Front End build and deployment requires [NPM](https://www.npmjs.com/) and [NodeJS](https://nodejs.org).
 
 Testing requires an installed version of HSQLDB. If this is already installed in your system, specify to make the absolute path of the hsqldb directory, e.g. `make HSQLDB_DIR=/usr/local/lib/hsqldb-2.3.3/hsqldb`. Otherwise, make will automatically download and unpack a local copy of HSQLDB in the current directory.
 
