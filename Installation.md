@@ -1,4 +1,5 @@
 ## Prerequisites
+To build and run [Microsoft’s C++ REST SDK](https://github.com/microsoft/cpprestsdk) is needed to be installed in the system as a c++ library.
 
 To view CScout's diagrams you must have the [GraphViz](http://www.graphviz.org/) dot command in your executable file path.
 
@@ -11,5 +12,3 @@ Testing requires an installed version of HSQLDB. If this is already installed in
 * To build and test, run `make test`.
 * To install (typically after building and testing), run `sudo make install`.
 * To see CScout in action run `make example`.
-
-During Installation [Microsoft’s C++ REST SDK](https://github.com/microsoft/cpprestsdk) will be downloaded and installed.
