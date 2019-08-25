@@ -1,1 +1,3 @@
+When CScout is executed it runs backend and frontend simultaneously. 
 The backend C++ server runs on port 13780. It can be changed if Cscout is ran with the flag `-P [Port no]` and front Ends connector port is changed accordingly by options in the side drawer of the app. Front End's default port is 5000 it changes with the flag `-p [Port no]` or if chosen port is not available. There is an option to only run back end with flag `-T`. Then you can run front end seperately in deployment mode with `serve` the already bult or installed folder or in development mode by running `npm start` in cscoutFront folder.
+
