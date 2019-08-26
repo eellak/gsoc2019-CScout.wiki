@@ -8,5 +8,5 @@ CScout is a source code analyzer and refactoring browser for collections of C pr
 ## Table of Contents
 * [Home](https://github.com/eellak/gsoc2019-CScout/wiki)
 * [Installation](https://github.com/eellak/gsoc2019-CScout/wiki/Installation)
-* [Operation](https://github.com/eellak/gsoc2019-CScout/wiki/Operatiion)
+* [Operation](https://github.com/eellak/gsoc2019-CScout/wiki/Operation)
 * [Progress](https://github.com/eellak/gsoc2019-CScout/wiki/Progress)
